@@ -1,0 +1,67 @@
+general:
+  niche: "global_geopolitics"
+  sub_niches: ["us-china", "middle-east", "nato-russia", "brics", "trade-war", "elections"]
+  language: "en"
+  daily_video_count: 1
+  output_dir: "./output"
+  archive_retention_days: 30
+
+research:
+  provider: "tavily"
+  tavily_api_key: "${TAVILY_API_KEY}"
+  newsapi_key: "${NEWSAPI_KEY}"
+  time_window: "24h"
+  max_articles: 10
+
+script:
+  provider: "ollama" # anthropic
+  anthropic_api_key: "${ANTHROPIC_API_KEY}"
+  anthropic_model: "claude-sonnet-4-20250514"
+  ollama_model: "qwen3.5:9b"
+  ollama_base_url: "http://localhost:11434"
+  default_template: "breaking_news"
+  min_quality_score: 40
+  max_rewrite_attempts: 3
+  word_count_target: 1400
+  target_duration_minutes: 9
+
+audio:
+  provider: "elevenlabs"
+  elevenlabs_api_key: "${ELEVENLABS_API_KEY}"
+  elevenlabs_voice_id: "pNInz6obpgDQGcFmaJgB"
+  edge_tts_voice: "en-US-GuyNeural"
+  audio_bitrate: "128k"
+
+visual:
+  provider: "pexels"
+  pexels_api_key: "${PEXELS_API_KEY}"
+  pixabay_api_key: "${PIXABAY_API_KEY}"
+  clip_count: 15
+  min_clip_duration: 5
+  resolution: "1920x1080"
+
+subtitle:
+  enabled: true
+  whisper_model: "base"
+  burn_in: true
+  font_size: 24
+  font_color: "#FFFFFF"
+  outline_color: "#000000"
+
+review:
+  enabled: true
+  notify_on_ready: true
+  review_dir: "./review_queue"
+
+upload:
+  youtube_client_id: "${YOUTUBE_CLIENT_ID}"
+  youtube_client_secret: "${YOUTUBE_CLIENT_SECRET}"
+  youtube_token_file: "./secrets/youtube_token.json"
+  default_visibility: "public"
+  category_id: "25"
+
+notification:
+  enabled: true
+  provider: "telegram"
+  telegram_bot_token: "${TELEGRAM_BOT_TOKEN}"
+  telegram_chat_id: "${TELEGRAM_CHAT_ID}"

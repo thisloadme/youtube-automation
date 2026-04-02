@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  yt-automate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: yt_automate
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
+      - ./review_queue:/app/review_queue
+      - ./secrets:/app/secrets
+    network_mode: "host"
+    restart: "no"

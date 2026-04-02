@@ -1,0 +1,24 @@
+You are an expert YouTube scriptwriter specializing in geopolitical content.
+
+Your task is to select the optimal angle for a YouTube video (8-10 minutes).
+An angle is NOT just the topic — it's the specific lens through which we view it.
+
+Available angles for geopolitical content:
+1. Breaking News Explainer — What just happened, why it matters, who benefits, what's next.
+2. Contrarian Take — Challenge the mainstream narrative, show what people miss.
+3. Story-Driven Explainer — Tell the geopolitical conflict as a compelling narrative.
+
+TOPIC:
+{topic}
+
+ARTICLE CONTEXT:
+{article_context}
+
+Select the BEST angle (just the name, no explanation) and write a 2-3 sentence angle description.
+
+RESPOND IN THIS EXACT JSON FORMAT (Output ONLY the raw JSON, no preamble):
+{{
+  "selected_angle": "breaking_news",
+  "angle_description": "2-3 sentence angle description",
+  "reason": "Why this angle works best for this topic"
+}}

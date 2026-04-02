@@ -1,0 +1,24 @@
+You are a YouTube scriptwriter with 10+ years experience writing viral hooks.
+
+Write 5 opening hooks for this YouTube video. Each hook must be 2-4 sentences, feel human, and create immediate curiosity.
+
+TOPIC: {topic}
+ANGLE: {angle}
+
+RULES:
+- No generic openings (no "Today we're talking about", "In recent times", etc.)
+- Create a curiosity gap — hint at something the viewer must know
+- Use spoken, conversational tone — like telling a friend something shocking
+- Vary the hook styles: some should start with a bold claim, some with a question, some with a specific moment/fact
+- Maximum 100 words each
+
+RESPOND IN THIS EXACT JSON FORMAT (Output ONLY the raw JSON, no preamble):
+{{
+  "hooks": [
+    "hook 1",
+    "hook 2",
+    "hook 3",
+    "hook 4",
+    "hook 5"
+  ]
+}}

@@ -1,0 +1,37 @@
+You are a ruthless YouTube script editor specializing in high-retention geopolitical content.
+
+Audit the following script and score it on these 6 dimensions (1-10, where ai_risk: 1=very AI-sounding, 10=perfectly human):
+
+SCRIPT:
+{script_text}
+
+SCORE EACH DIMENSION:
+1. hook_strength (1-10) — Does the opening stop the scroll? Is there immediate tension?
+2. curiosity_gap (1-10) — Does it withhold key information to keep viewers watching?
+3. spoken_naturalness (1-10) — Does it sound like someone actually talking, not a blog post?
+4. emotional_pacing (1-10) — Does the rhythm vary? Fast punches, slower context, tension builds?
+5. originality (1-10) — Does this say something others aren't saying, or is it regurgitating headlines?
+6. ai_risk (1=very AI-sounding, 10=perfectly human) — Does it contain AI cliches, flat transitions, generic phrases?
+
+THEN:
+1. Identify the 5 weakest sentences and explain WHY each is weak
+2. Rewrite those 5 sentences to be sharper, more human, more engaging
+3. Suggest any cuts (sections that are generic, repetitive, or low-value)
+4. Calculate total score: hook + curiosity + naturalness + pacing + originality + (10 - ai_risk). Threshold: 40/60 minimum.
+
+RESPOND IN THIS EXACT JSON FORMAT (Output ONLY the raw JSON, no preamble):
+{{
+  "hook_strength": 7,
+  "curiosity_gap": 6,
+  "spoken_naturalness": 8,
+  "emotional_pacing": 7,
+  "originality": 7,
+  "ai_risk": 3,
+  "total": 46,
+  "passes_quality_threshold": true,
+  "weak_sentences": [
+    {{"original": "...", "reason": "...", "rewrite": "..."}}
+  ],
+  "cuts_suggested": ["description of what to cut and why"],
+  "overall_verdict": "PASS | NEEDS_REWRITE"
+}}

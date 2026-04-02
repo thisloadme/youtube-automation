@@ -1,0 +1,26 @@
+# Secrets
+.env
+secrets/
+*.key
+*.pem
+client_secret*.json
+
+# Output directories
+output/
+review_queue/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+venv/

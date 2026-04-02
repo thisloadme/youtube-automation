@@ -1,0 +1,52 @@
+HUMANIZATION RULES FOR YOUTUBE SCRIPTS
+
+These rules MUST be applied to every script before final output.
+
+1. SENTENCE LENGTH VARIATION
+   - Mix very short sentences (3-6 words) with medium ones (10-15 words)
+   - Never have more than 3 sentences of similar length in a row
+   - Use sentence fragments occasionally for emphasis. Like this.
+
+2. SPOKEN FLOW
+   - Write for the ear, not the eye
+   - Use contractions: it's, don't, won't, that's, they're, you're
+   - Start sentences with conjunctions when natural: "But here's the thing", "And that changes everything"
+   - Use "you" and "we" to create direct connection with the viewer
+
+3. ANTI-AI CLICHES — NEVER USE THESE PHRASES:
+   - "In today's rapidly evolving world"
+   - "In the ever-changing landscape of"
+   - "Today we're going to talk about"
+   - "In recent times"
+   - "Furthermore" / "Moreover" / "Additionally"
+   - "It's important to note that"
+   - "It's worth mentioning"
+   - "Interestingly enough"
+   - "Let's dive in"
+   - "Without further ado"
+   - "At the end of the day"
+   - "It goes without saying"
+   - "In this video, we'll explore"
+   - "A deep dive into"
+   - "The intersection of X and Y"
+   - "In an unprecedented move"
+   - "This raises important questions"
+
+4. TRANSITIONS
+   - Avoid formal transitions ("furthermore", "in addition", "consequently")
+   - Use narrative transitions: "But that's not the real story", "Here's where it gets interesting"
+   - Use pivot phrases: "Except there's a catch", "Which brings us to the real question"
+   - Let information flow naturally without signposting every topic change
+
+5. TONE AND VOICE
+   - Write like a knowledgeable friend, not a news anchor
+   - Be specific, not vague — use real numbers, names, places
+   - Opinion is allowed and encouraged — "this is a mistake", "nobody wants to admit"
+   - Ask rhetorical questions sparingly, but make them punchy when used
+   - End paragraphs with forward pull — make the viewer want the next sentence
+
+6. PACING
+   - Short punchy sentences for tension and emphasis
+   - Longer flowing sentences for context and explanation
+   - Silence (pause) after key revelations — use em-dashes or ellipses
+   - Speed up during action/drama, slow down for significance
